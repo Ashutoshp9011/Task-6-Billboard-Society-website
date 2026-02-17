@@ -1,0 +1,264 @@
+
+body{
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.main{
+    height: 15%;
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+}
+.main img{
+    padding: 18px;
+    height: 70px;
+    width: 100px;
+}
+#ashu{
+    display: flex;
+    gap: 69px;
+    align-items: center;
+    color: rgb(5, 5, 5);
+    cursor: pointer;
+    font-size: 8px; 
+    font-weight: 400;
+}
+#four{
+    position: absolute;
+    right: 10%;
+    padding: 10px 15px ;
+    background-color: rgb(255, 255, 255);
+    border-radius: 60px;
+    font-weight: 600;
+    font-size: 10px;
+    color: rgb(0, 0, 0);
+}
+#five{
+    position: absolute;
+    right: 3%;
+    padding: 10px 15px ;
+    background-color: rgb(0, 0, 0);
+    border-radius: 70px;
+    font-weight: 600;
+    font-size: 10px;
+    color: rgb(246, 243, 243);
+}
+#six{
+    position: absolute;
+    bottom: 22%;
+    left: 3%;
+    padding: 10px 15px ;
+    background-color: rgb(255, 255, 255);
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 10px;
+    color: rgb(7, 7, 7);
+}
+#seven{
+    position: absolute;
+    bottom: 22%;
+    left: 15%;
+    padding: 10px 15px ;
+    background-color: rgb(255, 255, 255);
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 10px;
+    color: rgb(7, 7, 7);
+}
+#eight{
+    position: absolute;
+    bottom: 22%;
+    left: 30%;
+    padding: 10px 15px ;
+    background-color: rgb(255, 255, 255);
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 10px;
+    color: rgb(7, 7, 7);
+}
+.popular h5{
+    position: absolute;
+    bottom: 1%;
+    left: 1%;
+    padding: 10px 15px ;
+    background-color: rgb(255, 255, 255);
+    border-radius: 50px;
+    font-weight: 400;
+    font-size: 15px;
+    color: rgb(7, 7, 7);
+     gap: 69px;
+}
+
+.popular #dashboard{
+    position: absolute;
+    bottom: 5%;
+    left: 13.5%;
+    padding: 10px 15px ;
+    background-color: rgb(255, 255, 255);
+    border-radius: 50px;
+    font-weight: 300;
+    font-size: 10px;
+    color: rgb(7, 7, 7);
+}
+.popular #dashboard{
+    position: absolute;
+    bottom: 5%;
+    left: 13.5%;
+    padding: 10px 15px ;
+    background-color: rgb(255, 255, 255);
+    border-radius: 50px;
+    font-weight: 300;
+    font-size: 10px;
+    color: rgb(7, 7, 7);
+}
+.popular #landing{
+    position: absolute;
+    bottom: 5%;
+    left: 22%;
+    padding: 10px 15px ;
+    background-color: rgb(255, 255, 255);
+    border-radius: 50px;
+    font-weight: 300;
+    font-size: 10px;
+    color: rgb(7, 7, 7);
+}
+.popular #logo{
+    position: absolute;
+    bottom: 5%;
+    left: 31%;
+    padding: 10px 15px ;
+    background-color: rgb(255, 255, 255);
+    border-radius: 50px;
+    font-weight: 300;
+    font-size: 10px;
+    color: rgb(7, 7, 7);
+}
+.popular #advertisement{
+    position: absolute;
+    bottom: 5%;
+    left: 37%;
+    padding: 10px 15px ;
+    background-color: rgb(255, 255, 255);
+    border-radius: 50px;
+    font-weight: 300;
+    font-size: 10px;
+    color: rgb(7, 7, 7);
+}
+.popular #card{
+    position: absolute;
+    bottom: 5%;
+    left:49%;
+     padding:10px 15px; 
+     background-color:white; 
+     border-radius :50%; 
+     font-weight :300; 
+     font-size :10px; 
+     color :rgb(7,7,7); 
+}
+.popular #icons{
+   position:absolute; 
+   bottom :4%; 
+   left :10%; 
+   padding :10px 15px; 
+   background-color:white; 
+   border-radius :50%; 
+   font-weight :300; 
+   font-size :10px; 
+   color :rgb(7,7,7);  
+}
+
+.bottom{
+    display: flex;
+    height: 90%;
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+}
+.bottom img{
+    padding: 30px;
+    padding-left: 63%;
+    height: 450px;
+    width: 400px;
+    color: rgb(5, 5, 5);
+    object-fit: cover;
+}
+#riya h1 {
+   position: absolute;
+   left: 6px;
+   font-size: 50px; 
+   padding-left: 20px;
+   font-weight: 600;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+#riya h4 {
+    position: absolute;
+    left: 6.9px;
+    bottom: 32%;
+    font-size: 19px; 
+    padding-left: 20px;
+    font-weight: 100;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.card{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(255, 249, 249);
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+}
+   
+.card img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.hidden{
+    height: 70px;
+    width: 200px;
+    display: flex;
+    position: absolute;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(transparent,rgb(8, 8, 8));
+    bottom: -70px;
+
+    transition: all ease 0.5s;
+}
+
+
+.hidden h3{
+    color: rgb(255, 255, 255);
+    font-size: 13px;
+    padding-left: 5px;
+    
+}
+.hidden h2{
+    color: rgb(5, 5, 5);
+    font-size: 13px;
+    padding-right: 5px;
+    position: absolute;
+    left:70%;
+   
+    border-radius: 50%;
+    background-color: rgb(247, 245, 245);
+    padding: 3px 2%;
+}
+.hidden h1{
+    color: rgb(4, 4, 4);
+    font-size: 14px;
+    padding-right: 4.8px ;
+    padding-left: 4.8px;
+    position: absolute;
+    left:85%;
+
+    border-radius: 50%;
+    background-color: rgb(247, 245, 245);
+    padding: 3px 2%;
+}
+
+.card:hover .hidden{
+    bottom: 0px;
+}
